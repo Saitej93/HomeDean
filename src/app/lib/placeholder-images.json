@@ -1,0 +1,59 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Professional home service expert in a premium modern living room, representing HomeDean's precision.",
+      "imageUrl": "https://picsum.photos/seed/homedean-service-hero/1920/1080",
+      "imageHint": "home maintenance"
+    },
+    {
+      "id": "ac-service",
+      "description": "Create a high-end, ultra-realistic 3D advertisement render of a modern wall-mounted air conditioner. 🧊 Product Focus: Only the AC unit should be visible. Design: sleek, minimal, futuristic. Finish: glossy white with subtle reflections. Edges: smooth, premium curved design. Add a soft LED indicator light. ❄️ Cooling Effect: Luxurious cool blue airflow coming out of the AC. Airflow should look smooth, glowing, and elegant. Add subtle mist and tiny glowing particles. 🎨 Background: clean, minimal gradient (white to light blue/royal blue fade). No clutter. Add a soft shadow. 💡 Lighting: Studio lighting, soft highlights on edges, balanced reflections. 📸 Angle: Slight angled perspective. in the style of luxury product advertising, minimalism, high-end commercial photography, soft shadows, cinematic lighting.",
+      "imageUrl": "https://picsum.photos/seed/ac-lux-ad-final/1200/800",
+      "imageHint": "luxury ac"
+    },
+    {
+      "id": "washing-machine",
+      "description": "Modern white washing machine being repaired",
+      "imageUrl": "https://picsum.photos/seed/wash-repair-lux/600/400",
+      "imageHint": "appliance repair"
+    },
+    {
+      "id": "plumbing",
+      "description": "High-end kitchen faucet and professional plumbing service",
+      "imageUrl": "https://picsum.photos/seed/plumb-lux/600/400",
+      "imageHint": "plumbing"
+    },
+    {
+      "id": "electrical",
+      "description": "Electrician working on a clean modern smart home panel",
+      "imageUrl": "https://picsum.photos/seed/electric-smart/600/400",
+      "imageHint": "electrician"
+    },
+    {
+      "id": "deep-cleaning",
+      "description": "Professional cleaning of a bright, minimalist living room",
+      "imageUrl": "https://picsum.photos/seed/clean-minimal/600/400",
+      "imageHint": "home cleaning"
+    },
+    {
+      "id": "tank-cleaning",
+      "description": "Industrial water purification and tank cleaning equipment",
+      "imageUrl": "https://picsum.photos/seed/water-pure/600/400",
+      "imageHint": "water filter"
+    },
+    {
+      "id": "washroom-cleaning",
+      "description": "Sparkling clean luxury bathroom with blue tiles",
+      "imageUrl": "https://picsum.photos/seed/bath-blue-lux/600/400",
+      "imageHint": "clean bathroom"
+    },
+    {
+      "id": "maid-service",
+      "description": "Professional housekeeper in a clean premium residence",
+      "imageUrl": "https://picsum.photos/seed/maid-pro/600/400",
+      "imageHint": "housekeeper"
+    }
+  ]
+}
